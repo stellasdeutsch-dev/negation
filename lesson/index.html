@@ -60,10 +60,10 @@ section{position:relative;z-index:1;padding-block:60px;scroll-margin-top:64px}
 /* type */
 .h{font:700 var(--fs-h2)/1.1 var(--f-text);letter-spacing:-.03em;margin:0;text-transform:none;text-wrap:balance;overflow-wrap:break-word;max-width:22ch}
 .h .wd{display:inline-block}
-.h.s{font-size:var(--fs-h3);line-height:1.15}
+.h.s{font-size:var(--fs-h3);line-height:1.15;max-width:32ch}
 .rp{background:var(--red);color:#fff;padding:0 .18em .04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.sb{display:inline-block;position:relative;padding-bottom:.12em}
-.sb::after{content:"";position:absolute;left:0;right:0;bottom:-.06em;height:.16em;background:var(--stripe);background-size:14px 14px;border-radius:.1em}
+.sb{position:relative;white-space:nowrap}
+.sb::after{content:"";position:absolute;left:0;right:0;bottom:-.1em;height:.16em;background:var(--stripe);background-size:14px 14px;border-radius:.1em}
 .lede{font:400 var(--fs-lead)/1.4 var(--f-text);color:var(--ink-2);max-width:720px;margin:18px 0 0}
 .de{font-weight:600;color:var(--ink)}
 .joke{color:var(--mute)}
